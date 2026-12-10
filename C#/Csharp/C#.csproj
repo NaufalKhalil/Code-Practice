@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="L030-For Loop (Menghitung Total Bilangan Genap).cs" />
+    <Compile Include="L033-Mencari Nilai Terbesar dan Terkecil.cs" />
   </ItemGroup>
 
 </Project>
