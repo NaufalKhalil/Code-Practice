@@ -39,13 +39,13 @@ namespace Radix_Converter {
     class C_Opsi_user {
         public static string Data_awal(string[] Opsi_pilihan) {
             Console.Write("=> Jenis data apa yang akan anda input? : ");
-            string Jenis_data = Console.ReadLine();
+            string Jenis_data = Console.ReadLine()!;
             Jenis_data = Jenis_data.ToUpper();
 
             while (!Opsi_pilihan.Contains(Jenis_data)) {
                 Console.WriteLine("[Error] Silahkan memilih opsi yang valid");
                 Console.Write("=> Jenis data apa yang akan anda input? : ");
-                Jenis_data = Console.ReadLine();
+                Jenis_data = Console.ReadLine()!;
                 Jenis_data = Jenis_data.ToUpper();
             }
             return Jenis_data;
@@ -53,13 +53,13 @@ namespace Radix_Converter {
 
         public static string Data_akhir(string[] Opsi_pilihan) {
             Console.Write("=> Akan diubah ke jenis data apa? : ");
-            string Jenis_data = Console.ReadLine();
+            string Jenis_data = Console.ReadLine()!;
             Jenis_data = Jenis_data.ToUpper();
 
             while (!Opsi_pilihan.Contains(Jenis_data)) {
                 Console.WriteLine("[Error] Silahkan memilih opsi yang valid");
                 Console.Write("=> Akan diubah ke jenis data apa? : ");
-                Jenis_data = Console.ReadLine();
+                Jenis_data = Console.ReadLine()!;
                 Jenis_data = Jenis_data.ToUpper();
             }
             return Jenis_data;
