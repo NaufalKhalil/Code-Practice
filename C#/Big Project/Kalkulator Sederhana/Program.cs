@@ -94,6 +94,6 @@ class Program_Main
                 }
             }
         }
-        Console.Write("[Info] Program Selesai!"); //10 soal : 70 menit (boleh tidak berurut) : flowchat, procedure, praktek 70 menit 
+        Console.Write("[Info] Program Selesai!");
     }
 }
